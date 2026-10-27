@@ -1,6 +1,6 @@
 [platform]
 description=TPP3(G3) Board
-version=TPP3W(G3)-4.01
+version=TPP3W(G3)-5.00
 rom=1310720
 ram=132352
 codebits=24

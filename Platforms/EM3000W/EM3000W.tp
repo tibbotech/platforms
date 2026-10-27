@@ -1,6 +1,6 @@
 [platform]
 description=EM3000 Module
-version=EM3000W-4.01
+version=EM3000W-5.00
 rom=1310720
 ram=132352
 codebits=24
