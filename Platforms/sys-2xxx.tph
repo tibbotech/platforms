@@ -456,7 +456,7 @@ syscall(829,"91.TDL") atan2( y as float, x as float) as float
 'Calculates the square root.
 
 
-#if PLATFORM_ID=EM2000W or PLATFORM_ID=TPP2WG2 or PLATFORM_ID=TPP3WG2 or PLATFORM_ID=TPP2WG3 or PLATFORM_ID=TPP3WG3 or PLATFORM_ID=EM3000W
+#if PLATFORM_ID=EM2000W or PLATFORM_ID=TPP2WG2 or PLATFORM_ID=TPP3WG2 or PLATFORM_ID=TPP2WG3 or PLATFORM_ID=TPP3WG3 or PLATFORM_ID=EM3000W or PLATFORM_ID=EM2206W
 
 '--------------------------------------------------------------------
 syscall(893) sys.delayms(ms as dword) 

@@ -297,7 +297,7 @@ enum  pl_ser_baud
     PL_SER_BAUD_921600 =      65  '<b>PLATFORM CONSTANT.</b> The value that will set the baudrate to 921600.
 end enum
 
-#elif PLATFORM_ID=EM3000W or PLATFORM_ID=TPP2WG3 or PLATFORM_ID=TPP3WG3
+#elif PLATFORM_ID=EM3000W or PLATFORM_ID=TPP2WG3 or PLATFORM_ID=TPP3WG3 or PLATFORM_ID=EM2206W
 
 enum  pl_ser_baud
     PL_SER_BAUD_2400   =   37376, '<b>PLATFORM CONSTANT.</b> The value that will set the baudrate to 2400.	
